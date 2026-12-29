@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.10.0.schema.json
+PackageIdentifier: TJCapProject.TJCap
+PackageVersion: 3.2.0
+PackageLocale: zh-TW
+Publisher: TJCap Project
+PackageName: TJCap
+PackageUrl: https://joey971018yt.github.io/TJCap-Vcam/
+License: Apache-2.0
+ShortDescription: Windows 10/11 專用 iOS 與 Android 有線 USB 虛擬擷取卡
+Description: >-
+  TJCap 是一款免費開源（Apache-2.0）的 Windows 10/11 專用 iOS（iPhone/iPad）與 Android
+  有線 USB 虛擬擷取卡。透過一般 USB-C 或 Lightning 傳輸線即可輸出最高 3840p、60/120fps
+  原生比例畫面與 48kHz 立體聲音訊，直接作為 DirectShow 虛擬裝置（TJCap (Video) 與
+  TJCap (Audio)）接入 OBS Studio、Discord 與 Zoom，免裝 iTunes、免越獄免 Root、100% 本機處理。
+ReleaseNotesUrl: https://github.com/joey971018yt/TJCap-Vcam/releases/tag/v3.2.0
+ManifestType: locale
+ManifestVersion: 1.10.0
