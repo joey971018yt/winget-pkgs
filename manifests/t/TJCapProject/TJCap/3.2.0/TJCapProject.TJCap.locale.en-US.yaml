@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+PackageIdentifier: TJCapProject.TJCap
+PackageVersion: 3.2.0
+PackageLocale: en-US
+Publisher: TJCap Project
+PublisherUrl: https://github.com/joey971018yt/TJCap-Vcam
+PublisherSupportUrl: https://github.com/joey971018yt/TJCap-Vcam/issues
+PackageName: TJCap
+PackageUrl: https://joey971018yt.github.io/TJCap-Vcam/
+License: Apache-2.0
+LicenseUrl: https://github.com/joey971018yt/TJCap-Vcam/blob/main/LICENSE
+ShortDescription: Wired USB virtual capture card for iOS and Android on Windows 10/11
+Description: >-
+  TJCap is a free, open-source wired USB virtual capture card for iOS (iPhone/iPad) and Android
+  on Windows 10/11. It streams up to 3840p, 60/120fps native-aspect video and 48kHz stereo audio
+  over a standard USB-C or Lightning cable directly into OBS Studio, Discord, and Zoom as native
+  DirectShow devices (TJCap (Video) and TJCap (Audio)). Includes standalone iOS pairing without
+  iTunes, bundled scrcpy-server v5.0.1 with AudioGuard for Android, D3D11VA hardware decode,
+  a borderless monitor (F11), frame-time graph HUD (Tab), and 100% local processing.
+Moniker: tjcap
+Tags:
+  - capture-card
+  - virtual-camera
+  - obs
+  - obs-studio
+  - screen-mirroring
+  - ios
+  - iphone
+  - ipad
+  - android
+  - scrcpy
+  - streaming
+  - discord
+  - directshow
+  - usb
+  - low-latency
+  - open-source
+ReleaseNotesUrl: https://github.com/joey971018yt/TJCap-Vcam/releases/tag/v3.2.0
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
